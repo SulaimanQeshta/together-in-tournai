@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5ec">
+  <title>Together in Tournai | Community & Kindness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#"><span class="brand-icon">♥</span><span class="brand-name">TOGETHER <i>IN TOURNAI</i></span></a>
+  <nav><a href="#about" data-i18n="navAbout">Our story</a><a href="#gallery" data-i18n="navGallery">Gallery</a><a href="#videos" data-i18n="navVideos">Videos</a><a href="admin.html" data-i18n="navAdmin">Admin</a><label class="language-label"><span class="sr-only">Language</span><select id="languageSelect" aria-label="Choose language"><option value="en">EN</option><option value="fr">FR</option></select></label></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow" data-i18n="heroEyebrow">A COMMUNITY BUILT ON KINDNESS</p>
+    <h1 data-i18n-html="heroTitle">ONE COMMUNITY.<br><em>ONE BIG HEART.</em></h1>
+    <p data-i18n="heroText">Celebrating the people, volunteers and little moments that bring warmth, hope and togetherness to Tournai.</p>
+    <a class="cta" href="#about" data-i18n="heroCta">DISCOVER OUR COMMUNITY →</a>
+  </div>
+  <div class="hero-decoration" aria-hidden="true">
+    <div class="circle circle-back"></div><div class="circle circle-front"></div>
+    <div class="heart-card"><span>♥</span><b>Kindness<br>brings us together</b><small>TOURNAI · BELGIUM</small></div>
+    <div class="flower flower-one">✿</div><div class="flower flower-two">✽</div>
+  </div>
+  <div class="hero-tag">HUMANITY · FRIENDSHIP · SOLIDARITY</div>
+</section>
+<section id="about">
+  <p class="eyebrow" data-i18n="aboutEyebrow">01 / THE HEART OF OUR COMMUNITY</p>
+  <div class="about-layout"><div><h2 data-i18n-html="aboutTitle">Together, we make<br><em>a difference.</em></h2></div>
+  <p id="aboutText">is more than an organisation; it is a family built on kindness, respect and solidarity. Our heartfelt thanks to the amazing staff, dedicated volunteers and wonderful residents who make this community special. Together, we create hope, friendship and humanity every day.</p></div>
+</section>
+<section id="gallery">
+  <p class="eyebrow" data-i18n="galleryEyebrow">02 / SHARED MEMORIES</p><h2 data-i18n-html="galleryTitle">Our <em>Gallery</em></h2>
+  <p class="section-intro" data-i18n="galleryText">A collection of moments, activities and people who make our community special.</p>
+  <div id="galleryGrid" class="grid"></div>
+</section>
+<section id="videos">
+  <p class="eyebrow" data-i18n="videosEyebrow">03 / STORIES IN MOTION</p><h2 data-i18n-html="videosTitle">Community <em>Videos</em></h2>
+  <p class="section-intro" data-i18n="videosText">Relive activities, celebrations, projects and special moments together.</p>
+  <div id="videoList" class="grid"></div>
+</section>
+<section class="closing">
+  <div class="closing-heart">♥</div><p class="eyebrow" data-i18n="closingEyebrow">SIDE BY SIDE, HEART TO HEART</p>
+  <h2 data-i18n-html="closingTitle">Small acts can make<br><em>a world of difference.</em></h2>
+  <p data-i18n="closingText">Thank you to everyone who brings kindness and humanity into everyday life in Tournai.</p>
+</section>
+</main>
+<footer>TOGETHER IN TOURNAI · AN INDEPENDENT COMMUNITY PROJECT · NOT AN OFFICIAL BELGIAN RED CROSS WEBSITE</footer>
+</body></html>
